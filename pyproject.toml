@@ -10,17 +10,17 @@ authors = [
 ]
 requires-python = ">=3.11"
 dependencies = [
-    "cryptography==50.0.2",
-    "google-api-python-client==2.202.0",
-    "google-auth==2.63.1",
-    "google-auth-oauthlib==1.5.0",
+    "cryptography==51.0.1",
+    "google-api-python-client==2.204.1",
+    "google-auth==2.63.7",
+    "google-auth-oauthlib==1.6.0",
     "keyring==25.7.0",
     "mcp==2.3.0",
     "numpy==2.4.6",
-    "platformdirs==4.14.8",
+    "platformdirs==4.16.0",
     "pydantic==2.14.4",
     # Windows has no system time zone database; the quota resets at Pacific midnight (IF-SW-7).
-    "tzdata==2026.3",
+    "tzdata==2026.6",
 ]
 
 [project.scripts]
@@ -28,7 +28,7 @@ ytintel-mcp = "ytintel.server.app:main"
 ytintel = "ytintel.cli:main"
 
 [build-system]
-requires = ["uv_build>=0.9,<0.14"]
+requires = ["uv_build>=0.9,<0.15"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
@@ -125,16 +125,16 @@ forbidden_modules = ["ytintel.adapters", "ytintel.server"]
 
 [dependency-groups]
 dev = [
-    "hypothesis==6.170.17",
-    "import-linter==2.17",
+    "hypothesis==6.177.1",
+    "import-linter==2.18",
     "jsonschema==4.26.0",
-    "mypy==2.4.1",
+    "mypy==2.5.0",
     "pre-commit==4.7.0",
-    "pymarkdownlnt==0.9.42",
+    "pymarkdownlnt==0.9.43",
     "pytest==9.2.0",
     "pytest-benchmark==5.3.1",
     "pytest-cov==7.1.0",
     "pytest-socket==0.8.1",
-    "ruff==0.17.6",
+    "ruff==0.17.8",
     "scikit-learn==1.9.1",
 ]
